@@ -1,30 +1,30 @@
 include:
   # --- MODE 1: DONGLE MODE ---
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: minisweep_dongle
     artifact-name: mode1_dongle_central
 
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: minisweep_left
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: mode1_left_peripheral
 
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: minisweep_right
     artifact-name: mode1_right_peripheral
 
   # --- MODE 2: NO-DONGLE MODE (Left is Central + Solo) ---
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: minisweep_left
     artifact-name: mode2_left_central
 
   # --- MODE 3: RIGHT-SIDE MASTER / SOLO ---
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: minisweep_right
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y
     artifact-name: mode3_right_central
 
   # --- UTILITY: BOND RESET ---
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: settings_reset
