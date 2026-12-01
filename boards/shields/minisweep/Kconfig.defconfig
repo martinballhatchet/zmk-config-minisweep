@@ -1,0 +1,39 @@
+if SHIELD_MINISWEEP_DONGLE
+
+config ZMK_KEYBOARD_NAME
+    default "minisweepdongle"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+    default 2
+
+endif
+
+if SHIELD_MINISWEEP_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "minisweep-left"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_MINISWEEP_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "minisweep-right"
+
+endif
+
+if ZMK_SPLIT_ROLE_CENTRAL
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
+    default y
+
+endif

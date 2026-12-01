@@ -1,0 +1,8 @@
+config SHIELD_MINISWEEP_LEFT
+    def_bool $(shields_list_contains,minisweep_left)
+
+config SHIELD_MINISWEEP_RIGHT
+    def_bool $(shields_list_contains,minisweep_right)
+
+config SHIELD_MINISWEEP_DONGLE
+    def_bool $(shields_list_contains,minisweep_dongle)
