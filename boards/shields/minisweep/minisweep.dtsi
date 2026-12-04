@@ -2,6 +2,19 @@
 #include <physical_layouts.dtsi>
 
 / {
+    
+    leds {
+        compatible = "gpio-leds";
+        user_led: led_0 {
+            gpios = <&gpio0 15 GPIO_ACTIVE_HIGH>;
+            label = "User LED";
+        };
+    };
+
+    aliases {
+        indicator-led = &user_led;
+    };
+    
     chosen {
         zmk,kscan = &kscan0;
         zmk,physical-layout = &physical_layout0;
