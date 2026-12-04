@@ -6,16 +6,16 @@
         wakeup-source;
 
         input-gpios
-            = <&pro_micro 21 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 20 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 19 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 16 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 9  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&pro_micro 8  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            = <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 0: R (Pinky Top)
+            , <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 1: A (Ring Top)
+            , <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 2: I (Mid Top)
+            , <&pro_micro 19 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 3: N (Index Top)
+            , <&pro_micro 9  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 4: S (Pinky Bot)
+            , <&pro_micro 8  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 5: T (Ring Bot)
+            , <&pro_micro 7  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 6: O (Mid Bot)
+            , <&pro_micro 6  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 7: E (Index Bot)
+            , <&pro_micro 16 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 8: Space (Outer Thumb)
+            , <&pro_micro 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)> // 9: Backspace (Inner Thumb)
             ;
     };
 };
