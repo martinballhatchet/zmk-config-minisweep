@@ -5,8 +5,6 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
-#include "minisweep-combos.dtsi"
-
 
 //TODO: Replace S combo with something useful
 
@@ -151,13 +149,13 @@
 
         b {
             bindings = <&kp B>;
-            key-positions = <4 7>;
+            key-positions = <8 11>;
             layers = <0>;
         };
 
         c {
             bindings = <&kp C>;
-            key-positions = <7 6>;
+            key-positions = <11 10>;
             layers = <0>;
         };
 
@@ -175,7 +173,7 @@
 
         h {
             bindings = <&kp H>;
-            key-positions = <5 7>;
+            key-positions = <9 11>;
             layers = <0>;
         };
 
@@ -187,25 +185,25 @@
 
         k {
             bindings = <&kp K>;
-            key-positions = <4 6>;
+            key-positions = <8 10>;
             layers = <0>;
         };
 
         l {
             bindings = <&kp L>;
-            key-positions = <4 0>;
+            key-positions = <8 0>;
             layers = <0>;
         };
 
         m {
             bindings = <&kp M>;
-            key-positions = <4 5>;
+            key-positions = <8 9>;
             layers = <0>;
         };
 
         n {
             bindings = <&kp P>;
-            key-positions = <0 6>;
+            key-positions = <0 10>;
             layers = <0>;
         };
 
@@ -217,19 +215,19 @@
 
         qu {
             bindings = <&qu>;
-            key-positions = <1 7>;
+            key-positions = <1 11>;
             layers = <0>;
         };
 
         s {
             bindings = <&kp S>;
-            key-positions = <1 4>;
+            key-positions = <1 8>;
             layers = <0>;
         };
 
         u {
             bindings = <&kp U>;
-            key-positions = <5 6>;
+            key-positions = <9 10>;
             layers = <0>;
         };
 
@@ -247,150 +245,150 @@
 
         x {
             bindings = <&kp X>;
-            key-positions = <1 6>;
+            key-positions = <1 10>;
             layers = <0>;
         };
 
         y {
             bindings = <&kp Y>;
-            key-positions = <6 2>;
+            key-positions = <10 2>;
             layers = <0>;
         };
 
         z {
             bindings = <&kp Z>;
-            key-positions = <2 4>;
+            key-positions = <2 8>;
             layers = <0>;
         };
 
         caps_lock {
             bindings = <&kp CLCK>;
-            key-positions = <4 5 6 3>;
+            key-positions = <3 8 9 10>;
         };
 
         single_quote {
             bindings = <&kp SINGLE_QUOTE>;
-            key-positions = <5 6 3>;
+            key-positions = <9 10 3>;
             layers = <0 1>;
         };
 
         comma {
             bindings = <&kp COMMA>;
-            key-positions = <5 3>;
+            key-positions = <9 3>;
             layers = <0 1>;
         };
 
         exclamation {
             bindings = <&kp EXCLAMATION>;
-            key-positions = <5 1>;
+            key-positions = <9 1>;
             layers = <0>;
         };
 
         full_stop {
             bindings = <&kp PERIOD>;
-            key-positions = <6 3>;
+            key-positions = <10 3>;
             layers = <0 1>;
         };
 
         slash {
             bindings = <&kp SLASH>;
-            key-positions = <3 4>;
+            key-positions = <3 8>;
             layers = <0 1>;
         };
 
         backspace {
             bindings = <&kp BACKSPACE>;
-            key-positions = <2 7>;
+            key-positions = <2 11>;
         };
 
         delete {
             bindings = <&kp DELETE>;
-            key-positions = <2 5>;
+            key-positions = <2 9>;
         };
 
         enter {
             bindings = <&kp ENTER>;
-            key-positions = <3 7>;
+            key-positions = <3 11>;
         };
 
         bluetooth {
             bindings = <&tog 8>;
-            key-positions = <4 0 3 7>;
+            key-positions = <8 0 3 11>;
         };
 
         clear_bt_profile {
             bindings = <&bt BT_CLR>;
-            key-positions = <5 6 2 1>;
+            key-positions = <9 10 2 1>;
             layers = <8>;
         };
 
         hyphen {
             bindings = <&kp MINUS>;
-            key-positions = <0 5>;
+            key-positions = <0 9>;
             layers = <0>;
             layers = <0 1>;
         };
 
         semi_colon {
             bindings = <&kp SEMICOLON>;
-            key-positions = <6 5 4>;
+            key-positions = <10 9 8>;
             layers = <0 1>;
         };
 
         colon {
             bindings = <&kp COLON>;
-            key-positions = <6 5 7>;
+            key-positions = <10 9 11>;
             layers = <0 1>;
         };
 
         question_mark {
             bindings = <&kp QUESTION>;
-            key-positions = <1 2 7>;
+            key-positions = <1 2 11>;
         };
 
         double_quote {
             bindings = <&kp LS(NUMBER_2)>;
-            key-positions = <4 5 2>;
+            key-positions = <8 9 2>;
             layers = <0 1>;
         };
 
         smart_normal_brackets {
             bindings = <&normal_brackets>;
-            key-positions = <4 2 3>;
+            key-positions = <8 2 3>;
             layers = <0 1>;
         };
 
         right_bracket {
             bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <4 7 6>;
+            key-positions = <8 11 10>;
             layers = <0 1>;
         };
 
         at_symbol {
             bindings = <&kp LS(SQT)>;
-            key-positions = <5 2 7>;
+            key-positions = <9 2 11>;
         };
 
         back_slash {
             bindings = <&kp NON_US_BSLH>;
-            key-positions = <0 7>;
+            key-positions = <0 11>;
             layers = <0 1>;
         };
 
         ampersand {
             bindings = <&kp AMPERSAND>;
-            key-positions = <6 1 3>;
+            key-positions = <10 1 3>;
             layers = <0 1>;
         };
 
         hash {
             bindings = <&kp NON_US_HASH>;
-            key-positions = <6 3 2 7>;
+            key-positions = <10 3 2 11>;
         };
 
         asterisk {
             bindings = <&kp ASTERISK>;
-            key-positions = <0 4 5 1>;
+            key-positions = <0 8 9 1>;
         };
 
         tab {
@@ -412,38 +410,38 @@
 
         bluetooth_off {
             bindings = <&to 0>;
-            key-positions = <4 0 3 7>;
+            key-positions = <8 0 3 11>;
             layers = <8>;
         };
 
         ctrl_c {
             bindings = <&kp LC(C)>;
-            key-positions = <2 0 4>;
+            key-positions = <2 0 8>;
         };
 
         ctrl_v {
             bindings = <&kp LC(V)>;
-            key-positions = <0 4 3>;
+            key-positions = <0 8 3>;
         };
 
         ctrl_x {
             bindings = <&kp LC(X)>;
-            key-positions = <0 4 1>;
+            key-positions = <0 8 1>;
         };
 
         ctrl_y {
             bindings = <&kp LC(Y)>;
-            key-positions = <0 4 6>;
+            key-positions = <0 8 10>;
         };
 
         ctrl_z {
             bindings = <&kp LC(Z)>;
-            key-positions = <0 4 5>;
+            key-positions = <0 8 9>;
         };
 
         ctrl_w {
             bindings = <&kp LC(W)>;
-            key-positions = <0 4 7>;
+            key-positions = <0 8 11>;
         };
 
         escape {
@@ -453,7 +451,7 @@
 
         print_screen {
             bindings = <&kp PRINTSCREEN>;
-            key-positions = <1 4 7>;
+            key-positions = <1 8 11>;
         };
 
         f9 {
@@ -476,7 +474,7 @@
 
         f12 {
             bindings = <&kp F12>;
-            key-positions = <5 4>;
+            key-positions = <9 8>;
             layers = <2>;
         };
 
@@ -488,107 +486,107 @@
 
         right_square_bracket {
             bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <0 6 7>;
+            key-positions = <0 10 11>;
             layers = <0 1>;
         };
 
         smart_curly_brackets {
             bindings = <&curly_brackets>;
-            key-positions = <0 7 1>;
+            key-positions = <0 11 1>;
             layers = <0 1>;
         };
 
         right_curly_bracket {
             bindings = <&kp RIGHT_BRACE>;
-            key-positions = <7 4 5>;
+            key-positions = <11 8 9>;
             layers = <0 1>;
         };
 
         pound {
             bindings = <&kp HASH>;
-            key-positions = <5 2 3>;
+            key-positions = <9 2 3>;
             layers = <0 1>;
         };
 
         dollar {
             bindings = <&kp DOLLAR>;
-            key-positions = <1 6 7>;
+            key-positions = <1 10 11>;
             layers = <0 1>;
         };
 
         underscore {
             bindings = <&kp UNDERSCORE>;
-            key-positions = <6 4 3>;
+            key-positions = <10 8 3>;
             layers = <0 1>;
         };
 
         plus {
             bindings = <&kp PLUS>;
-            key-positions = <4 3 1>;
+            key-positions = <8 3 1>;
             layers = <0 1>;
         };
 
         percent {
             bindings = <&kp PERCENT>;
-            key-positions = <0 5 6>;
+            key-positions = <0 9 10>;
             layers = <0 1>;
         };
 
         equals {
             bindings = <&kp EQUAL>;
-            key-positions = <4 1 2>;
+            key-positions = <8 1 2>;
             layers = <0 1>;
         };
 
         negation {
             bindings = <&kp LS(GRAVE)>;
-            key-positions = <1 0 6>;
+            key-positions = <1 0 10>;
             layers = <0 1>;
         };
 
         double_pipe {
             bindings = <&kp RA(GRAVE)>;
-            key-positions = <1 4 5>;
+            key-positions = <1 8 9>;
             layers = <0 1>;
         };
 
         back_tick {
             bindings = <&kp GRAVE>;
-            key-positions = <4 5 3>;
+            key-positions = <8 9 3>;
             layers = <0 1>;
         };
 
         page_up {
             bindings = <&kp PAGE_UP>;
-            key-positions = <4 2 7>;
+            key-positions = <2 8 11>;
         };
 
         page_down {
             bindings = <&kp PAGE_DOWN>;
-            key-positions = <6 3 0>;
+            key-positions = <0 3 10>;
         };
 
         pipe {
             bindings = <&kp PIPE2>;
-            key-positions = <0 7 2>;
+            key-positions = <0 11 2>;
             layers = <0 1>;
         };
 
         less_than {
             bindings = <&kp LESS_THAN>;
-            key-positions = <0 2 5>;
+            key-positions = <0 2 9>;
             layers = <0 1>;
         };
 
         greater_than {
             bindings = <&kp GREATER_THAN>;
-            key-positions = <4 1 6>;
+            key-positions = <8 1 10>;
             layers = <0 1>;
         };
 
         tilde {
             bindings = <&kp TILDE2>;
-            key-positions = <0 5 3>;
+            key-positions = <0 9 3>;
             layers = <0 1>;
         };
 
@@ -600,7 +598,7 @@
 
         media_mouse_scroll_down {
             bindings = <&msc SCRL_DOWN>;
-            key-positions = <0 6>;
+            key-positions = <0 10>;
             layers = <3>;
         };
 
@@ -612,61 +610,61 @@
 
         arrows_page_up {
             bindings = <&kp PAGE_UP>;
-            key-positions = <2 6>;
+            key-positions = <2 10>;
             layers = <5>;
         };
 
         arrows_page_down {
             bindings = <&kp PAGE_DOWN>;
-            key-positions = <5 7>;
+            key-positions = <9 11>;
             layers = <5>;
         };
 
         mouse_layer_scroll_up {
             bindings = <&msc SCRL_UP>;
-            key-positions = <1 4 6>;
+            key-positions = <1 8 10>;
             layers = <6>;
         };
 
         mouse_layer_scroll_down {
             bindings = <&msc SCRL_DOWN>;
-            key-positions = <5 6 4>;
+            key-positions = <8 9 10>;
             layers = <6>;
         };
 
         mouse_layer_scroll_left {
             bindings = <&msc SCRL_LEFT>;
-            key-positions = <5 4 1>;
+            key-positions = <9 8 1>;
             layers = <6>;
         };
 
         mouse_layer_scroll_right {
             bindings = <&msc SCRL_RIGHT>;
-            key-positions = <6 1 5>;
+            key-positions = <10 1 9>;
             layers = <6>;
         };
 
         media_switch_display {
             bindings = <&kp LC(LG(D))>;
-            key-positions = <5 6>;
+            key-positions = <9 10>;
             layers = <3>;
         };
 
         media_desktop_left {
             bindings = <&kp LC(LG(LEFT_BRACKET))>;
-            key-positions = <5 2>;
+            key-positions = <9 2>;
             layers = <3>;
         };
 
         media_desktop_right {
             bindings = <&kp LC(LG(RIGHT_BRACKET))>;
-            key-positions = <6 1>;
+            key-positions = <10 1>;
             layers = <3>;
         };
 
         bt_clear_all {
             bindings = <&bt BT_CLR_ALL>;
-            key-positions = <5 6>;
+            key-positions = <9 10>;
             layers = <8>;
         };
     };
