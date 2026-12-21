@@ -28,3 +28,9 @@ include:
   - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: settings_reset
+
+  # --- RAINSTOE ---
+  - board: nice_nano//zmk
+    shield: minisweep_left
+    cmake-args: -DKEYMAP_FILE=${{ github.workspace }}/config/minisweep_rainstoe.keymap
+    artifact-name: rainstoe_left_central
