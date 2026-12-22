@@ -661,9 +661,9 @@ TODO: right hand combos?
         // 8: MEDIA
         media_mob {
             bindings = <
-                &kp C_MENU_PICK        &ht NATIVE_FULLSCREEN C_MENU_UP &ht C_AC_HOME C_AC_BACK &lt LAYERS C_VOL_UP   &kp C_MENU_PICK        &ht NATIVE_FULLSCREEN C_MENU_UP &ht C_AC_HOME C_AC_BACK &lt LAYERS C_VOL_UP 
-                &lt ARROWS C_MENU_LEFT &ht C_PLAY_PAUSE C_MENU_DOWN    &kp C_MENU_RIGHT        &lt MOUSE C_VOL_DN    &lt ARROWS C_MENU_LEFT &ht C_PLAY_PAUSE C_MENU_DOWN    &kp C_MENU_RIGHT        &lt MOUSE C_VOL_DN 
-                                                                       &trans                  &trans                &trans &trans
+                &kp C_MENU_PICK        &ht NATIVE_FULLSCREEN C_MENU_UP &ht C_AC_HOME C_AC_BACK 	&lt LAYERS C_VOL_UP   	&kp C_MENU_PICK        	&ht NATIVE_FULLSCREEN C_MENU_UP &ht C_AC_HOME C_AC_BACK &lt LAYERS C_VOL_UP 
+                &lt ARROWS C_MENU_LEFT &ht C_PLAY_PAUSE C_MENU_DOWN    &kp C_MENU_RIGHT        	&lt MOUSE C_VOL_DN    	&lt ARROWS C_MENU_LEFT 	&ht C_PLAY_PAUSE C_MENU_DOWN    &kp C_MENU_RIGHT        &lt MOUSE C_VOL_DN 
+                                                                       &trans					&trans					&trans 		    		&trans
             >;
         };
 
@@ -708,7 +708,7 @@ TODO: right hand combos?
             bindings = <
                 &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &trans        &trans &mkp LCLK      &mmv MOVE_UP   &mkp RCLK 
                 &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &trans        &trans &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT
-                                                              &trans &trans &trans &trans
+                                              &trans &trans                 &trans &trans
             >;
         };
 
@@ -717,7 +717,7 @@ TODO: right hand combos?
             bindings = <
                 &trans &trans &trans &trans &trans &trans &trans &trans
                 &trans &trans &trans &trans &trans &trans &trans &trans
-                                     &trans &trans &trans &trans
+                              &trans &trans &trans &trans
             >;
         };
     };
